@@ -13,6 +13,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./contrib/logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./contrib/logo-light.svg">
+    <!-- markdownlint-disable-next-line MD013 -->
     <img alt="zoxide-romanized logo" src="./contrib/logo-light.svg" height="128" width="128">
   </picture>
   <br />
@@ -378,7 +379,6 @@ Both packages install the same `zoxide` executable; install only one.
 [fzf-man]: https://junegunn.github.io/fzf/reference/
 [fzf]: https://github.com/junegunn/fzf
 [glob]: https://man7.org/linux/man-pages/man7/glob.7.html
-[issues]: https://github.com/Lineance/zoxide/issues/new
 [joshuto]: https://github.com/kamiyaa/joshuto
 [lf]: https://github.com/gokcehan/lf
 [lf-wiki]: https://github.com/gokcehan/lf/wiki/Integrations#zoxide

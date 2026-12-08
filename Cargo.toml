@@ -3,12 +3,12 @@ authors = ["Ajeet D'Souza <98ajeet@gmail.com>"]
 categories = ["command-line-utilities", "filesystem"]
 description = "A smarter cd command with pinyin and initials matching"
 edition = "2024"
-homepage = "https://github.com/Lineance/zoxide"
+homepage = "https://github.com/Lineance/zoxide-romanized"
 keywords = ["cli", "filesystem", "shell", "tool", "utility"]
 license = "MIT"
 name = "zoxide-romanized"
 readme = "README.md"
-repository = "https://github.com/Lineance/zoxide"
+repository = "https://github.com/Lineance/zoxide-romanized"
 rust-version = "1.95.0"
 version.workspace = true
 

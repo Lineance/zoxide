@@ -87,7 +87,7 @@ from this fork, when available, are listed on the [Lineance releases][releases]
 page. On Unix, the installer fetches the matching fork build:
 
 ```sh
-curl -sSfL https://raw.githubusercontent.com/Lineance/zoxide/main/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/Lineance/zoxide-romanized/main/install.sh | sh
 ```
 
 The shell setup remains the usual `zoxide init` command. Your existing
@@ -372,7 +372,7 @@ Both packages install the same `zoxide` executable; install only one.
 [clink]: https://github.com/mridgers/clink
 [crates.io-badge]: https://img.shields.io/crates/v/zoxide-romanized?logo=rust&logoColor=white&style=flat-square
 [crates.io]: https://crates.io/crates/zoxide-romanized
-[downloads-badge]: https://img.shields.io/github/downloads/Lineance/zoxide/total?logo=github&logoColor=white&style=flat-square
+[downloads-badge]: https://img.shields.io/github/downloads/Lineance/zoxide-romanized/total?logo=github&logoColor=white&style=flat-square
 [emacs]: https://www.gnu.org/software/emacs/
 [felix]: https://github.com/kyoheiu/felix
 [fzf-installation]: https://github.com/junegunn/fzf#installation
@@ -389,7 +389,7 @@ Both packages install the same `zoxide` executable; install only one.
 [ranger]: https://github.com/ranger/ranger
 [raycast]: https://www.raycast.com/
 [raycast-zoxide]: https://www.raycast.com/mrpunkin/raycast-zoxide
-[releases]: https://github.com/Lineance/zoxide/releases
+[releases]: https://github.com/Lineance/zoxide-romanized/releases
 [rfm]: https://github.com/dsxmachina/rfm
 [sesh]: https://github.com/joshmedeski/sesh
 [superfile]: https://github.com/yorukot/superfile

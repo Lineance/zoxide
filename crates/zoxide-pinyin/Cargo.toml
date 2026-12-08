@@ -5,7 +5,7 @@ edition = "2024"
 rust-version = "1.95.0"
 description = "A smarter cd command with pinyin matching"
 license = "MIT"
-repository = "https://github.com/Lineance/zoxide"
+repository = "https://github.com/Lineance/zoxide-romanized"
 readme = "README.md"
 
 [[bin]]
